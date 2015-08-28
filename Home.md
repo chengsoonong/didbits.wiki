@@ -4,7 +4,8 @@ This is a list of things that you should check to debug some common problems whe
 
 ## Ideas
 
-Machine Learning experimental paradigm, do not train on the test set.
+* Machine Learning experimental paradigm, do not train on the test set.
+* To explain or to predict? [Galit Schmueli](http://www.galitshmueli.com/content/explain-or-predict)
 
 ## Cheng's thoughts
 
