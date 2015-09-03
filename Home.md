@@ -55,3 +55,7 @@ Andrew Ng had a stanford course [slides here](http://cs229.stanford.edu/material
 3. How to get started on a machine learning problem
 
 Coded up in an ipython notebook at [astroml](http://www.astroml.org/sklearn_tutorial/practical.html).
+
+## Notes
+
+* Checking machine learning [blog](http://people.ucsc.edu/~praman1/2015/02/07/Debugging-In-MachineLearning.html)
