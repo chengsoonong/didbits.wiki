@@ -19,8 +19,20 @@ carpentry workshop (bash, git, basic python).
 Schedule:
 
 - Theory
+  * Goal of machine learning (prediction versus understanding)
+  * Principles of machine learning
+    - Language: features, targets (how these are encoded)
+      * Training and testing
+        - How to estimate generalisation error?
+        - What is over-fitting (and how to avoid it---later)?
+  * Catalog of classic problems
+    - Unsupervised learning (dim reduction, clustering)
+    - Supervised learning (classification, regression)
+      * Learning methods (Max-margin, ML, MAP, etc)
+    - Structured prediction (graphical models)
 - Q&A
 - Practice
+  * Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
 - Q&A (followed by beer hour)
 
 The plan is to have about 2 hours of theory, which the three of us will
