@@ -24,6 +24,7 @@ Schedule:
 - Q&A
 - Practice
   * Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
+  * [Jupyter notebook](http://www.astroml.org/sklearn_tutorial/practical.html) describing similar sanity checks
 - Q&A (followed by beer hour)
 
 
