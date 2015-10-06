@@ -1,20 +1,11 @@
-# Sanity checklist
+# Machine Learning Pilot School
 
-This is a list of things that you should check to debug some common problems when using machine learning to solve practical problems.
+Instead of teaching people how to build machine learning tools, there is an alternative audience of researchers who are users of machine learning. This is analogous to people who design and build airplanes and the pilots who fly them. Both are highly skilled occupations, but with different skill sets.
 
-## Ideas
+**Our workshop is on 13 November 2015.**
 
-* Machine Learning experimental paradigm, do not train on the test set.
-* To explain or to predict? [Galit Schmueli](http://www.galitshmueli.com/content/explain-or-predict)
-* Checking machine learning [blog](http://people.ucsc.edu/~praman1/2015/02/07/Debugging-In-MachineLearning.html)
-
-## Cheng's thoughts
-
-10-11 Sept : Software carpentry workshop
-
-Our workshop is on one of the last two Fridays of November. Assume that
-attendees have the background similar to doing one of the software
-carpentry workshop (bash, git, basic python).
+Assume that attendees have the background similar to doing one of the software
+carpentry workshop (bash, git, basic python), which the school ran on 10 September 2015.
 
 Schedule:
 
@@ -35,14 +26,18 @@ Schedule:
   * Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
 - Q&A (followed by beer hour)
 
-The plan is to have about 2 hours of theory, which the three of us will
-present. In the chat with Steve after, I thought it would be good to have
-two dimensions:
 
-1. Learning problems: unsupervised (dim reduction, clustering), supervised
-(classification, regression), some sort of graphical models
-2. Learning methods: frequentist (e.g. SVM), probabilistic (MAP), Bayesian
-(posterior)
+----------
+
+## Sanity checklist
+
+This is a list of things that you should check to debug some common problems when using machine learning to solve practical problems.
+
+## Ideas
+
+* Machine Learning experimental paradigm, do not train on the test set.
+* To explain or to predict? [Galit Schmueli](http://www.galitshmueli.com/content/explain-or-predict)
+* Checking machine learning [blog](http://people.ucsc.edu/~praman1/2015/02/07/Debugging-In-MachineLearning.html)
 
 
 ## Steve's thoughts
@@ -69,7 +64,7 @@ Andrew Ng had a stanford course [slides here](http://cs229.stanford.edu/material
 
 Coded up in an ipython notebook at [astroml](http://www.astroml.org/sklearn_tutorial/practical.html).
 
-## Machine Learning Pilot School
+## Machine Learning Pilot School 
 
 Instead of teaching people how to build machine learning tools, there is an alternative audience of researchers who are users of machine learning. This is analogous to people who design and build airplanes and the pilots who fly them. Both are highly skilled occupations, but with different skill sets.
 
