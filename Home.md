@@ -23,12 +23,14 @@ Schedule:
       * Learning methods (Max-margin, ML, MAP, etc)
     - Structured prediction (graphical models)
 - Q&A [11:30am -- 12:00pm]
-- LUNCH [12:00pm -- 1:00pm]
-- Hands on workshop [1:00 -- 3:00pm]
-- Afternoon tea [3:00 -- 3:30pm]
-- Practice [3:30pm -- 4:15pm]
-  * Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
-  * [Jupyter notebook](http://www.astroml.org/sklearn_tutorial/practical.html) describing similar sanity checks
-- Q&A (followed by beer hour) [4:15 -- 4:45pm]
+- LUNCH [12:00 -- 1:00pm]
+- Practice [1:00 -- 2:30pm]
+  * Hands on workshop [1:00 -- 1:30pm] Jack Simpson Jupyter
+  * Sanity checking machine learning [1:30pm -- 2:30pm]
+    - Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
+    - [Jupyter notebook](http://www.astroml.org/sklearn_tutorial/practical.html) describing similar sanity checks
+- Afternoon tea [2:30 -- 3:00pm]
+- Case studies [3:00 -- 4:00pm]
+- Q&A (followed by beer hour) [4:00 -- 4:30pm]
 
 
