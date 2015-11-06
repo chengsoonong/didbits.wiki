@@ -9,28 +9,39 @@ carpentry workshop (bash, git, basic python), which the school ran on 10 Septemb
 
 Schedule:
 
-- Theory [9:30am -- 11:00am]
-  * Goal of machine learning ([prediction versus understanding](https://github.com/chengsoonong/didbits/wiki/Prediction-vs-Causation)) [9:30am -- 9:45am]
-  * Principles of machine learning [9:45am]
-    - Language: features, targets (how these are encoded)
-      * Training and testing
-        - How to estimate generalisation error?
-        - What is over-fitting (and how to avoid it---later)?
-  * Morning tea [10:15am]
-  * Catalog of classic problems [10:45am -- 11:30am]
-    - Unsupervised learning (dim reduction, clustering)
-    - Supervised learning (classification, regression)
-      * Learning methods (Max-margin, ML, MAP, etc)
-    - Structured prediction (graphical models)
-- Q&A [11:30am -- 12:00pm]
-- LUNCH [12:00 -- 1:00pm]
-- Practice [1:00 -- 2:30pm]
-  * Hands on workshop [1:00 -- 1:30pm] Jack Simpson Jupyter
-  * Sanity checking machine learning [1:30pm -- 2:30pm]
-    - Andrew Ng's guidelines (I also have some notes on this modeled off Andrew's. See from slide 54 onwards of http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf)
-    - [Jupyter notebook](http://www.astroml.org/sklearn_tutorial/practical.html) describing similar sanity checks
-- Afternoon tea [2:30 -- 3:00pm]
-- Case studies [3:00 -- 4:00pm]
-- Q&A (followed by beer hour) [4:00 -- 4:30pm]
+| Time | Activity | Speaker |
+|:----:|:---------|:--------|
+|09:30-10:15| Goal of machine learning ([prediction versus understanding](https://github.com/chengsoonong/didbits/wiki/Prediction-vs-Causation)) | Cheng Soon Ong |
+|           | Principles of machine learning |  |
+|           | Language: features, targets (how these are encoded) |  |
+|           | Training and testing |  |
+|           |  * How to estimate generalisation error? |  |
+|           |  * Parameters and over-fitting |  |
 
+| 10:15-10:45 | Morning tea |
+|:----:|:---------|
+
+| Time | Activity | Speaker |
+|:----:|:---------|:--------|
+|10:45-11:30| Catalog of classic problems | Mark Reid |
+|           |  Unsupervised learning (dimensionality reduction, clustering) |  |
+|           |  Supervised learning (classification, regression) |  |
+|           |  Learning methods (Max-margin, ML, MAP, etc) |  |
+|           |  Structured prediction (graphical models) |  |
+
+| 11:30-12:00 | Q&A |
+|:----:|:---------|
+| **12:00-13:00** | **LUNCH** |
+
+| Time | Activity | Speaker |
+|:----:|:---------|:--------|
+| 13:00-13:30 | Hands on workshop with Jupyter | Jack Simpson |
+| 13:30-14:30 | Sanity checking machine learning | Steve Gould |
+|    | See from slide 54 onwards of [these slides](http://users.cecs.anu.edu.au/~sgould/teaching/anuMLWorkshop-2011.pdf) |  |
+|    | [Jupyter notebook](http://www.astroml.org/sklearn_tutorial/practical.html) with similar sanity checks |  |
+
+| 14:30-15:00 | Afternoon tea |
+|:----:|:---------|
+| 15:00-16:00 | Case studies |
+| **16:00-16:30** | Q&A (followed by beer hour) |
 
