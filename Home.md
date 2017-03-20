@@ -1,6 +1,6 @@
 # Resources for learning
 
-- [Machine Learning Pilot School](https://github.com/chengsoonong/didbits/wiki/Pilot-School.md)
+- [Machine Learning Pilot School](https://github.com/chengsoonong/didbits/wiki/Pilot-School)
 
 
 
