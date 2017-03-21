@@ -20,10 +20,14 @@
   Ten Simple Rules for Effective Statistical Practice
   http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004961
 
+- William Stafford Noble, A Quick Guide to Organising Computational Biology Projects
+  http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424
+
+
 
 ## Reproducible Research
 
-- Victoria Stodden1, Marcia McNutt2, David H. Bailey3, Ewa Deelman4, Yolanda Gil4, Brooks Hanson5, Michael A. Heroux6, John P.A. Ioannidis7, Michela Taufer8
+- Victoria Stodden, Marcia McNutt, David H. Bailey, Ewa Deelman, Yolanda Gil, Brooks Hanson, Michael A. Heroux, John P.A. Ioannidis, Michela Taufer
   Enhancing reproducibility for computational methods, Science, 354 (6317), pp. 1240-1241, 2016
   http://science.sciencemag.org/content/354/6317/1240.full
 
