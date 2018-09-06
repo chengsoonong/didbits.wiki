@@ -6,8 +6,8 @@ Attribution Statement: Ong, Cheng Soon (2017): Machine Learning for Insect Class
 
 License: CSIRO Data Licence
 
-## Bee image labels
+## Pose labels for bee images
 
 A set of pose labels for the above images can be found [here](files/bees/bee-poses.json "Bee pose labels"). The readme for that file is provided [here](files/bees/bee-poses-readme.txt "Bee pose labels readme").
 
-These labels have been placed in the public domain. Attribution is appreciated. They were labelled by Agata Nabaglo and Jakub L. Nabaglo.
+These labels have been placed in the public domain. Attribution is appreciated. The labelling was done by Agata Nabaglo and Jakub L. Nabaglo.
